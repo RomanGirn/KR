@@ -1,0 +1,20 @@
+Smith,John,28,O+,Sergeant,AK-47;Glock;M4A1
+Doe,Jane,32,A-,Lieutenant,Glock
+Brown,Alex,25,B+,Private,AK-47;M4A1
+Grey,Robert,20,A+,Private,Glock
+William,Scott,23,AB+,Staff Sergeant,AK-47;Bazooka
+Johnson,Emily,27,O-,Corporal,M4A1;Glock
+Taylor,Michael,30,B-,Captain,AK-47;M4A1;Sniper Rifle
+Anderson,Olivia,24,A+,Private First Class,Glock
+Thomas,Daniel,19,AB-,Private,
+Jackson,Sophia,22,O+,Sergeant,M4A1;Glock
+White,David,29,B+,Corporal,AK-47;M4A1
+Harris,Emma,19,A-,Private,
+Martin,James,31,O+,Staff Sergeant,AK-47;M4A1;Bazooka
+Thompson,Mia,18,B-,Private,
+Garcia,Chris,33,AB+,Captain,M4A1;AK-47;USP-S
+Martinez,Ava,19,A+,Private,
+Robinson,Ethan,23,O-,Corporal,M4A1;AK-47
+Clark,Grace,28,B+,Sergeant,M4A1;Glock
+Rodriguez,Liam,34,A-,Major,AK-47;Sniper Rifle
+Lewis,Isabella,25,O+,Private First Class,Glock;M4A1
